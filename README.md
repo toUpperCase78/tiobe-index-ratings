@@ -78,6 +78,14 @@ In this repo, currently a total of 32 programming languages are being tracked mo
 
 ## HEADLINES
 
+### December 2026: C# is losing ground to the leading languages
+
+This month, C# has dropped below 3% market share for the first time since February 2019. This has happened only three times in the past 20 years. A clear gap is now emerging between C# and the four leading languages: Python, C, C++, and Java. We used to talk about the top five programming languages, but perhaps it is time to reconsider that terminology and refer to the top four instead.
+
+There is no obvious explanation for why C# is losing ground. One possible contributing factor could be a gradual shift in software development from Windows to Linux. Developers who traditionally relied to Microsoft's Visual Studio ecosystem may be moving towards GCC and Clang for C++ development. Although C# and .NET are fully supported on Linux, C# is arguably not the most natural or obvious choice for developers working in that environment.
+
+Elsewhere in the index, there are some interesting developments as well. Rust has re-entered the top 10, reaching its highest position ever at number 9. Quite remarkably, PHP has also made a comeback, returning to the top 10 this month. This may be related to the considerable attention surrounding the recently discovered PHP2Shell security vulnerability. Furthermore, Dart appears to be establishing itself as a regular in the top 20. It has now managed to stay there for a second consecutive month. Next month, TIOBE's Programming Language of the Year will be announced. C is currently in the strongest position to claim the title, followed by Java and Rust. _(Paul Jansen - Chief Executive Officer)_
+
 ### November 2026: Dart surprisingly breaks into the top 20
 
 Dart has entered the TIOBE Index Top 20 for the first time in its history. Last month, Julia re-entered the Top 20, but it has already been replaced by Dart this month. In last month's publication, we mentioned two contenders for a Top 20 position: OCaml and Dart. Surprisingly, Dart has already made it this month.
